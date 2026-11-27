@@ -1,7 +1,8 @@
 # Harte Growth
 
-Groeimarketingbureau voor dienstverleners aan de Costa Blanca en in Nederland.
-Website + funnel als fundament, content, SEO en ads als motor.
+Digitaal groeimarketingbureau voor ondernemers aan de Costa Blanca en in Nederland.
+Meertalige websites, SEO en GEO (vindbaarheid in Google en AI-zoekmachines), content en video,
+advertenties, social media, CRM en AI-automatisering met WhatsApp-opvolging.
 
 hartegrowth.eu
 
