@@ -211,6 +211,8 @@
 
 /* Podcastclips: afspeelknop op het shirt, niet over het gezicht (12 nov 2026) */
 #w-podcast .reel-start { top: 70%; }
+/* Eisman-clips (dec 2026): kop staat midden op de cover, knop daaronder */
+#w-podcast .reel.play-low .reel-start { top: 75.5%; }
 
 /* ---------- AI + vakmanschap (13 nov 2026) ---------- */
 .craft { display: grid; grid-template-columns: 1fr 1fr; margin-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--line); }
