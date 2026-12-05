@@ -11,7 +11,7 @@ Harte Growth is een groeimarketingbureau voor bedrijven die serieus door willen 
 - [Growth](https://hartegrowth.eu/diensten): €495 per maand. Lokale SEO, GEO (vindbaarheid in ChatGPT, Perplexity en Google AI-overzichten), content en conversieverbeteringen.
 - [Growth Partner](https://hartegrowth.eu/diensten): vanaf €995 per maand. Doorlopende samenwerking als externe online groeipartner.
 - [AI & Automation](https://hartegrowth.eu/diensten): automatische opvolging van aanvragen via WhatsApp, eenmalig ingericht, vaste prijs vooraf.
-- [Video van jouw foto's of clips](https://hartegrowth.eu/video): 5 tot 6 foto's of een paar ruwe clips zijn genoeg. Binnen 48 uur een gemonteerde video in 9:16, 16:9 of 1:1. €35 per video (actie, normaal €50), één revisieronde, geld terug als we er samen niet uitkomen. De video is van jou.
+- [Video van jouw foto's of clips](https://hartegrowth.eu/video): 5 tot 6 foto's of een paar ruwe clips zijn genoeg. Binnen 48 uur een gemonteerde video in 9:16, 16:9 of 1:1. €35 per video (actie, normaal €50), één revisieronde, geld terug als we er samen niet uitkomen. De video is van jou. Op de videopagina staan echte voorbeelden: bedrijfsfilms, auto- en motorsportcontent, podcast- en interviewclips met ondertiteling, website- en vastgoedvideo's en productvideo's voor webshops. Ook in het [Engels](https://hartegrowth.eu/en/video.html) en [Spaans](https://hartegrowth.eu/es/video.html).
 - [Google Business-profiel inrichten](https://hartegrowth.eu/diensten): vanaf €250.
 - [Gratis groeiscan](https://hartegrowth.eu/groeiscan): check van je website op SEO, snelheid, mobiel en techniek, met binnen 1 werkdag een rapport.
 
@@ -20,6 +20,8 @@ Harte Growth is een groeimarketingbureau voor bedrijven die serieus door willen 
 - Hoe snel zie ik resultaat? Een video binnen 48 uur, een website binnen twee weken. Bij lokale SEO zie je de eerste resultaten meestal binnen 6 tot 12 weken.
 - Zit ik ergens aan vast? Nee. Maandpakketten zijn maandelijks opzegbaar met één maand opzegtermijn. Video's en automatiseringen betaal je eenmalig.
 - Werken jullie in Spanje en meertalig? Ja, vanuit Nederland en de Costa Blanca, en remote door heel Europa. Websites gebouwd in tot vijf talen.
+- Word ik gevonden in ChatGPT en andere AI-zoekmachines? Daar richten we de site op in: een duidelijke pagina per dienst en plaats, gestructureerde gegevens (schema), een llms.txt en een goed ingevuld Google-profiel. Een vermelding garanderen kan niemand; je ziet elke maand wat we deden.
+- Voor welke bedrijven? Ondernemers aan de Costa Blanca (onder meer Moraira, Jávea, Altea, Dénia, Benidorm, Torrevieja) en in Nederland: installateurs, vastgoed en verhuur, horeca, zakelijke dienstverleners en webshops.
 - Hoe lever ik beeldmateriaal aan? Via WeTransfer of Google Drive, met de link via WhatsApp of mail.
 
 ## Cases (echte klanten, cijfers uit Google Search Console en Instagram Insights)
@@ -55,6 +57,7 @@ Harte Growth builds websites that bring in enquiries (from €550, in up to five
 
 - [Home (EN)](https://hartegrowth.eu/en/)
 - [Services](https://hartegrowth.eu/en/diensten.html)
+- [Video work](https://hartegrowth.eu/en/video.html)
 - [Case studies](https://hartegrowth.eu/en/cases.html)
 - [Free growth scan](https://hartegrowth.eu/en/groeiscan.html)
 - [Contact](https://hartegrowth.eu/en/contact.html)

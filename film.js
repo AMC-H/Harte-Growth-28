@@ -40,6 +40,8 @@
   setupFab();
   fillPrice();
   setupForm();
+  setupLeadLinks(); // knoppen naar het formulier kiezen alvast de juiste wens
+  setupReelStrip(); // Media: echte video's als tegels, spelen af bij hover
   setupMenu();
   setupMore();
   setupTuck();
@@ -1016,6 +1018,7 @@
       })
         .then(function (res) { if (!res.ok) throw new Error('status ' + res.status); })
         .then(function () {
+          if (window.hgTrack) window.hgTrack('generate_lead', { form: 'homepage', wens: data.wens, branche: data.branche, lang: LANG });
           form.hidden = true;
           done.hidden = false;
           done.focus();
@@ -1029,6 +1032,46 @@
           btn.disabled = false;
           btn.textContent = label;
         });
+    });
+  }
+
+  /* ---------- Links naar #contact met data-wens: zet die keuze alvast in het formulier ---------- */
+  function setupLeadLinks() {
+    var sel = document.getElementById('f-wens');
+    if (!sel) return;
+    toArray(document.querySelectorAll('a[data-wens]')).forEach(function (a) {
+      a.addEventListener('click', function () {
+        var i = parseInt(a.getAttribute('data-wens'), 10);
+        if (i >= 0 && i < sel.options.length) sel.selectedIndex = i;
+        if (window.hgTrack) window.hgTrack('cta_click', { cta: 'contact', from: (a.closest('.chapter') || {}).id || '', lang: LANG });
+      });
+    });
+  }
+
+  /* ---------- Media: tegels met echt videowerk. Poster staat er altijd; de video laadt pas bij hover
+   * (muis) of focus, zodat de homepage niet zwaarder wordt. Op touch en bij minder beweging alleen de poster. */
+  function setupReelStrip() {
+    var tiles = toArray(document.querySelectorAll('.reel-strip a'));
+    if (!tiles.length) return;
+    var canHover = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches;
+    tiles.forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (window.hgTrack) window.hgTrack('video_tile_click', { target: a.getAttribute('href'), lang: LANG });
+      });
+      if (!canHover) return;
+      var v = a.querySelector('video');
+      if (!v) return;
+      var start = function () {
+        if (!v.src) { v.src = v.getAttribute('data-src'); }
+        var pr = v.play();
+        a.classList.add('is-playing');
+        if (pr && pr.catch) pr.catch(function () { a.classList.remove('is-playing'); });
+      };
+      var stop = function () { v.pause(); a.classList.remove('is-playing'); };
+      a.addEventListener('mouseenter', start);
+      a.addEventListener('focus', start);
+      a.addEventListener('mouseleave', stop);
+      a.addEventListener('blur', stop);
     });
   }
 
