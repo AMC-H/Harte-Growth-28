@@ -13,7 +13,7 @@ Harte Growth is een groeimarketingbureau voor bedrijven die serieus door willen 
 - [AI & Automation](https://hartegrowth.eu/diensten): automatische opvolging van aanvragen via WhatsApp, eenmalig ingericht, vaste prijs vooraf.
 - [Video van jouw foto's of clips](https://hartegrowth.eu/video): 5 tot 6 foto's of een paar ruwe clips zijn genoeg. Binnen 48 uur een gemonteerde video in 9:16, 16:9 of 1:1. €35 per video (actie, normaal €50), één revisieronde, geld terug als we er samen niet uitkomen. De video is van jou. Op de videopagina staan echte voorbeelden: bedrijfsfilms, auto- en motorsportcontent, podcast- en interviewclips met ondertiteling, website- en vastgoedvideo's en productvideo's voor webshops. Ook in het [Engels](https://hartegrowth.eu/en/video.html) en [Spaans](https://hartegrowth.eu/es/video.html).
 - [Google Business-profiel inrichten](https://hartegrowth.eu/diensten): vanaf €250.
-- [Gratis groeiscan](https://hartegrowth.eu/groeiscan): check van je website op SEO, snelheid, mobiel en techniek, met binnen 1 werkdag een rapport.
+- [Groeiscan](https://hartegrowth.eu/groeiscan): check van je website op SEO, snelheid, mobiel en techniek, met binnen 1 werkdag een rapport.
 
 ## Veelgestelde vragen
 
@@ -45,7 +45,7 @@ Harte Growth is een groeimarketingbureau voor bedrijven die serieus door willen 
 - [Costa Blanca overzicht](https://hartegrowth.eu/costa-blanca/)
 - [Moraira](https://hartegrowth.eu/costa-blanca/moraira), [Jávea](https://hartegrowth.eu/costa-blanca/javea), [Altea](https://hartegrowth.eu/costa-blanca/altea), [Dénia](https://hartegrowth.eu/costa-blanca/denia), [Benidorm](https://hartegrowth.eu/costa-blanca/benidorm)
 
-## Gratis tools
+## Tools
 
 - [Groeiscan](https://hartegrowth.eu/groeiscan): SEO-, snelheid- en technische scan van elke URL.
 - [Concurrent-scan](https://hartegrowth.eu/tools/concurrent-scan): twee websites naast elkaar vergelijken op SEO-signalen.
@@ -59,7 +59,7 @@ Harte Growth builds websites that bring in enquiries (from €550, in up to five
 - [Services](https://hartegrowth.eu/en/diensten.html)
 - [Video work](https://hartegrowth.eu/en/video.html)
 - [Case studies](https://hartegrowth.eu/en/cases.html)
-- [Free growth scan](https://hartegrowth.eu/en/groeiscan.html)
+- [Growth scan](https://hartegrowth.eu/en/groeiscan.html)
 - [Contact](https://hartegrowth.eu/en/contact.html)
 
 ## Español
@@ -69,7 +69,7 @@ Harte Growth crea webs que generan solicitudes (desde 550 €, hasta en cinco id
 - [Inicio (ES)](https://hartegrowth.eu/es/)
 - [Servicios](https://hartegrowth.eu/es/diensten.html)
 - [Casos](https://hartegrowth.eu/es/cases.html)
-- [Escaneo de crecimiento gratis](https://hartegrowth.eu/es/groeiscan.html)
+- [Escaneo de crecimiento](https://hartegrowth.eu/es/groeiscan.html)
 - [Contacto](https://hartegrowth.eu/es/contact.html)
 
 ## Contact
